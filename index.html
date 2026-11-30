@@ -3,7 +3,7 @@
 <html lang="da">
 <head>
     <meta charset="UTF-8">
-    <meta name="app-version" content="RC48.51 (2026-11-30)">
+    <meta name="app-version" content="RC48.52 (2026-11-30)">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Venstre Syddjurs</title>
     <meta name="description" content="Officiel app for Venstre Syddjurs – nyheder, kalender, video og mærkesager.">
@@ -347,6 +347,9 @@
         #jul-popup .jp-vindue { position:absolute; left:13%; right:13%; top:66.5%; bottom:3.5%; border-radius:5% 5% 50% 50% / 8% 8% 100% 100%; overflow:hidden; box-shadow:inset 0 0 14px rgba(0,0,40,.55);
             background:linear-gradient(180deg,#1b2d6b 0%,#4b5fa8 32%,#e8935a 58%,#ffd08a 66%,#cfdcf2 67%,#f4f8ff 100%); }
         #jul-popup .jp-vindue::before { content:""; position:absolute; left:42%; top:50%; width:16%; height:16%; border-radius:50%; background:radial-gradient(circle,#fff6c8 0,#ffd27a 45%,rgba(255,190,90,0) 72%); }
+        #jul-popup .jp-vsnow { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+        #jul-popup .jp-vflake { position:absolute; top:-8px; border-radius:50%; background:#fff; box-shadow:0 0 3px rgba(255,255,255,.8); animation:jpvfall linear infinite; will-change:transform; }
+        @keyframes jpvfall { from { transform:translate3d(0,-8px,0); } to { transform:translate3d(var(--dx,10px),45vh,0); } }
         #jul-popup .jp-vindue img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 38%; }
         #jul-popup .jp-ball::before { content:""; position:absolute; left:12%; top:9%; width:44%; height:24%; border-radius:50%; transform:rotate(-30deg); background:linear-gradient(165deg, rgba(255,255,255,.8), rgba(255,255,255,.03)); filter:blur(1px); animation:jpshine 8s ease-in-out infinite alternate; z-index:3; }
         @keyframes jpshine { from { transform:rotate(-30deg) translateX(-3%); } to { transform:rotate(-30deg) translateX(4%); } }
@@ -363,7 +366,7 @@
         #jul-popup .jp-luk:focus-visible { outline:3px solid #f6dc86; outline-offset:2px; }
         #jul-popup .jp-luk svg { width:22px; height:22px; }
         #jul-popup .jp-kilde { position:absolute; left:0; right:0; bottom:10px; z-index:3; text-align:center; font-size:11px; letter-spacing:.04em; color:rgba(255,255,255,.9); text-shadow:0 1px 2px rgba(0,0,0,.7); }
-        @media (prefers-reduced-motion: reduce) { #jul-popup .jp-swing, #jul-popup .jp-ball::before, #jul-popup .jp-bokeh i { animation:none; } #jul-popup .jp-snow { display:none; } }
+        @media (prefers-reduced-motion: reduce) { #jul-popup .jp-swing, #jul-popup .jp-ball::before, #jul-popup .jp-bokeh i { animation:none; } #jul-popup .jp-snow, #jul-popup .jp-vsnow { display:none; } }
         #hero-overlay-gradient {
             position: absolute; inset: 0; pointer-events: none;
             background: linear-gradient(to top, rgba(11,27,51,0.94) 0%, rgba(11,27,51,0.6) 38%, rgba(11,27,51,0.2) 68%, rgba(11,27,51,0.05) 100%);
@@ -4978,6 +4981,12 @@ var fu=document.querySelector('#tab-forside > .rounded-3xl.overflow-hidden.md\\:
     for (i = 0; i < 70; i++) { e = document.createElement('span'); e.className = 'jp-flake'; r = 2 + Math.random() * 3.2;
       e.style.cssText = 'left:' + (Math.random() * 100).toFixed(1) + '%;width:' + r.toFixed(1) + 'px;height:' + r.toFixed(1) + 'px;opacity:' + (0.5 + Math.random() * 0.5).toFixed(2) +
         ';--dx:' + (Math.random() * 60 - 30).toFixed(0) + 'px;animation-duration:' + (8 + Math.random() * 9).toFixed(1) + 's;animation-delay:' + (-Math.random() * 14).toFixed(1) + 's'; s.appendChild(e); }
+    var vs = pop.querySelector('.jp-vindue');
+    if (vs) { var vc = document.createElement('div'); vc.className = 'jp-vsnow'; vc.setAttribute('aria-hidden', 'true');
+      for (i = 0; i < 36; i++) { e = document.createElement('span'); e.className = 'jp-vflake'; r = 1.8 + Math.random() * 2.6;
+        e.style.cssText = 'left:' + (Math.random() * 100).toFixed(1) + '%;width:' + r.toFixed(1) + 'px;height:' + r.toFixed(1) + 'px;opacity:' + (0.65 + Math.random() * 0.35).toFixed(2) +
+          ';--dx:' + (Math.random() * 30 - 15).toFixed(0) + 'px;animation-duration:' + (4 + Math.random() * 5).toFixed(1) + 's;animation-delay:' + (-Math.random() * 9).toFixed(1) + 's'; vc.appendChild(e); }
+      vs.appendChild(vc); }
   }
   function aaben() {
     if (!pop || el.hidden) return; opdater(); bygPynt();
