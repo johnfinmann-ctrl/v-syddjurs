@@ -3,7 +3,7 @@
 <html lang="da">
 <head>
     <meta charset="UTF-8">
-    <meta name="app-version" content="RC48.52 (2026-11-30)">
+    <meta name="app-version" content="RC48.53 (2026-11-30)">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Venstre Syddjurs</title>
     <meta name="description" content="Officiel app for Venstre Syddjurs – nyheder, kalender, video og mærkesager.">
@@ -4997,8 +4997,10 @@ var fu=document.querySelector('#tab-forside > .rounded-3xl.overflow-hidden.md\\:
     if (!pop || pop.hidden) return; pop.hidden = true; document.documentElement.style.overflow = '';
     try { if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true }); } catch (e) {}
   }
-  function lsGet() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
-  function lsSet(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  /* Vises hver gang appen aabnes (ny app-start/ny fane), ikke igen ved blot at skifte tilbage til den */
+  var memVal = null;
+  function lsGet() { try { return sessionStorage.getItem(KEY) || memVal; } catch (e) { return memVal; } }
+  function lsSet(v) { memVal = v; try { sessionStorage.setItem(KEY, v); } catch (e) {} }
   /* Automatisk pop-up: 2 sekunder efter at appen er åbnet/vendt tilbage til forgrunden, højst én gang pr. dansk kalenderdag.
      Forsøges igen ved visibilitychange/pageshow (iOS/PWA kan starte i baggrunden eller genoptages næste dag fra hukommelsen). */
   var autoTimer = null;
