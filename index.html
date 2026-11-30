@@ -3,7 +3,7 @@
 <html lang="da">
 <head>
     <meta charset="UTF-8">
-    <meta name="app-version" content="RC48.49 (2026-11-30)">
+    <meta name="app-version" content="RC48.50 (2026-11-30)">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Venstre Syddjurs</title>
     <meta name="description" content="Officiel app for Venstre Syddjurs – nyheder, kalender, video og mærkesager.">
@@ -4990,13 +4990,24 @@ var fu=document.querySelector('#tab-forside > .rounded-3xl.overflow-hidden.md\\:
   }
   function lsGet() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function lsSet(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
-  var autoTried = false;
-  function auto() {
-    if (autoTried || !pop) return; autoTried = true;
-    var t = dk(); if (!aktiv(t) || document.hidden) return;
+  /* Automatisk pop-up: 2 sekunder efter at appen er åbnet/vendt tilbage til forgrunden, højst én gang pr. dansk kalenderdag.
+     Forsøges igen ved visibilitychange/pageshow (iOS/PWA kan starte i baggrunden eller genoptages næste dag fra hukommelsen). */
+  var autoTimer = null;
+  function autoNu() {
+    autoTimer = null;
+    if (!pop) return;
+    opdater();
+    var t = dk(); if (!aktiv(t) || el.hidden) return;
+    if (document.visibilityState === 'hidden') return;           // forsøges igen, når appen bliver synlig
+    if (!pop.hidden) return;
     var idag = t.year + '-' + t.month + '-' + t.day; if (lsGet() === idag) return;
-    if (document.body.classList.contains('on-sub')) return;
     lsSet(idag); aaben();
+  }
+  function planlaegAuto() {
+    if (!pop || autoTimer) return;
+    var t = dk(); if (!aktiv(t)) return;
+    var idag = t.year + '-' + t.month + '-' + t.day; if (lsGet() === idag) return;
+    autoTimer = setTimeout(autoNu, 2000);
   }
   window.julPopupAaben = aaben;
   if (pop) {
@@ -5012,9 +5023,9 @@ var fu=document.querySelector('#tab-forside > .rounded-3xl.overflow-hidden.md\\:
   ball.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); aaben(); } });
   opdater();
   setInterval(opdater, 30000);
-  document.addEventListener('visibilitychange', opdater);
-  window.addEventListener('pageshow', opdater);
-  window.addEventListener('load', function () { setTimeout(auto, 1400); });
+  document.addEventListener('visibilitychange', function () { opdater(); if (document.visibilityState === 'visible') planlaegAuto(); });
+  window.addEventListener('pageshow', function () { opdater(); planlaegAuto(); });
+  if (document.readyState === 'complete') planlaegAuto(); else window.addEventListener('load', planlaegAuto);
 })();
 </script>
 </body>
