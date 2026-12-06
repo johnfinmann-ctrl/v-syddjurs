@@ -3,7 +3,7 @@
 <html lang="da">
 <head>
     <meta charset="UTF-8">
-    <meta name="app-version" content="RC48.54 (2026-12-02)">
+    <meta name="app-version" content="RC48.55 (2026-12-06)">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Venstre Syddjurs</title>
     <meta name="description" content="Officiel app for Venstre Syddjurs – nyheder, kalender, video og mærkesager.">
@@ -1583,6 +1583,18 @@ body.on-sub #page-band{display:block}
               langText: 'DEBATINDLÆG – skribenternes egen holdning.\n\nI et debatindlæg i Din Avis skriver byrådsmedlemmerne fra Venstre og Danmarksdemokraterne i Syddjurs Kommune, at klimahandlingsplanen skal udarbejdes i dialog med erhvervslivet, herunder landbruget, fordi erhvervene ifølge skribenterne kan bidrage mest til at nedbringe CO2-udledningen.\n\nSkribenterne oplyser, at Venstre, Danmarksdemokraterne og Konservative den 25. november i byrådet foreslog en mere systematisk inddragelse af erhvervslivet, blandt andet dialogmøder med erhvervene, en kortlægning af barrierer for grønne investeringer og en undersøgelse af bedre rådgivning og smidigere sagsbehandling. Ifølge indlægget blev forslaget stemt ned af byrådets flertal.\n\nKilde: Din Avis, debatindlæg fra byrådsmedlemmerne fra Venstre og Danmarksdemokraterne, 30. november 2026.', image: '',
               externalLink: 'https://dinavis.dk/debat/ECE19879405/uden-erhvervslivet-faar-vi-ingen-realistisk-klimahandlingsplan/', externalLinkLabel: 'Læs debatindlægget hos Din Avis',
               bjaelke: true, bjaelkeKilde: 'Din Avis · Debat', bjaelkeDato: '2026-11-30T10:00:00+01:00', bjaelkeUdloeb: '2026-12-14',
+              mediaPersons: [] },
+            // RC48.55: Virksomhedsbesøg hos Uptimast og Jydeland 3.12.2026. Én registrering: forsidekarrusel, Nyheder (Seneste + Erhverv), bjælke.
+            // Billederne er skærmbilleder fra Venstre i Syddjurs' Facebook-opslag, beskåret (menuer/ikoner fjernet). Rettigheder til fotograf ikke dokumenteret af mig.
+            // zoom:true -> billederne kan åbnes i fuld størrelse (imgZoom). Kalenderen er ikke i koden (ligger i appens data) -> ikke ændret.
+            { id: 900019, title: 'Venstre Syddjurs på spændende virksomhedsbesøg hos Uptimast og Jydeland', category: 'Erhverv', date: '2026-12-03', neverHero: true,
+              shortText: 'Venstre Syddjurs har besøgt virksomhederne Uptimast og Jydeland.',
+              langText: 'Venstre Syddjurs på spændende virksomhedsbesøg hos Uptimast og Jydeland\n\nTorsdag den 3. december 2026 var Venstre Syddjurs på virksomhedsbesøg hos Uptimast og Jydeland. Billederne er fra besøget.',
+              hideShortInDetail: true, fullImages: true, dropTitleDup: true, zoom: true,
+              image: './virksomhedsbesoeg-uptimast-hovedbillede.jpg', imageAlt: 'Deltagere fra Venstre Syddjurs i produktionshallen hos Uptimast',
+              gallery: [{ src: './virksomhedsbesoeg-uptimast-vaerksted.jpg', alt: 'Deltagerne på virksomhedsbesøg i værkstedet hos Uptimast' }],
+              externalLink: 'https://uptimast.dk/', externalLinkLabel: 'Læs mere om Uptimast',
+              bjaelke: true, bjaelkeKilde: 'Venstre Syddjurs', bjaelkeDato: '2026-12-03', bjaelkeUdloeb: '2026-12-17',
               mediaPersons: [] }
         ];
         // RC48.25: Facebook-video på Christoffer Pedersens profil (titel/indhold endnu ikke verificeret). Ikke en nyhed -> ikke i Nyheder/karrusel.
@@ -2551,6 +2563,7 @@ body.on-sub #page-band{display:block}
                     </a>` : ''}
                 </div>
             `;
+            if (item.zoom) content.querySelectorAll('img').forEach((im, i) => { if (i === 0 && item.imageAlt) im.alt = item.imageAlt; im.style.cursor = 'zoom-in'; im.setAttribute('role', 'button'); im.setAttribute('tabindex', '0'); im.setAttribute('aria-label', 'Åbn billedet i fuld størrelse'); im.addEventListener('click', () => imgZoom(im.currentSrc || im.src, im.alt)); im.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); imgZoom(im.currentSrc || im.src, im.alt); } }); });
             lucide.createIcons();
         }
 
@@ -5049,6 +5062,15 @@ var fu=document.querySelector('#tab-forside > .rounded-3xl.overflow-hidden.md\\:
   window.addEventListener('pageshow', function () { opdater(); planlaegAuto(); });
   if (document.readyState === 'complete') planlaegAuto(); else window.addEventListener('load', planlaegAuto);
 })();
+</script>
+<div id="img-zoom" hidden role="dialog" aria-modal="true" aria-label="Billede i fuld størrelse" style="position:fixed;inset:0;z-index:9600;background:rgba(0,0,0,.93);display:none;align-items:center;justify-content:center;padding:16px;">
+  <button type="button" id="img-zoom-x" aria-label="Luk billedet" style="position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:28px;line-height:1;cursor:pointer;">&times;</button>
+  <img id="img-zoom-img" alt="" style="max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;">
+</div>
+<script>
+function imgZoom(src, alt) { var o = document.getElementById('img-zoom'); if (!o) return; document.getElementById('img-zoom-img').src = src; document.getElementById('img-zoom-img').alt = alt || ''; o.hidden = false; o.style.display = 'flex'; document.getElementById('img-zoom-x').focus(); }
+function imgZoomLuk() { var o = document.getElementById('img-zoom'); if (!o) return; o.style.display = 'none'; o.hidden = true; }
+(function () { var o = document.getElementById('img-zoom'); if (!o) return; o.addEventListener('click', imgZoomLuk); document.addEventListener('keydown', function (e) { if (e.key === 'Escape') imgZoomLuk(); }); })();
 </script>
 </body>
 </html>
