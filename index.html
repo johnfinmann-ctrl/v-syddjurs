@@ -3,7 +3,7 @@
 <html lang="da">
 <head>
     <meta charset="UTF-8">
-    <meta name="app-version" content="RC48.55 (2026-12-06)">
+    <meta name="app-version" content="RC48.58 (2026-12-10)">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Venstre Syddjurs</title>
     <meta name="description" content="Officiel app for Venstre Syddjurs – nyheder, kalender, video og mærkesager.">
@@ -542,6 +542,47 @@ body.on-sub #page-band{display:block}
 .ba-cap #ba-pos{font-weight:700;color:#fff}
 @media(max-width:640px){.ba-stage{inset:56px 0 76px}.ba-nav{width:40px;height:40px;font-size:30px;top:auto;bottom:14px;transform:none}.ba-prev{left:10px}.ba-next{right:10px}.ba-cap{bottom:70px;padding:0 60px}.ba-stage img{border-radius:0}}
 </style>
+<style id="tema-css">
+/* RC48.56: temaside »Aarhus Airport & Kasernen« */
+.tm-hero{position:relative;overflow:hidden;border-radius:24px;min-height:250px;background:linear-gradient(135deg,#0B1B33 0%,#1D4ED8 62%,#2f63e0 100%);color:#fff;display:flex;align-items:flex-end}
+.tm-hero img{position:absolute;left:0;top:-34%;width:100%;height:150%;object-fit:cover;object-position:100% 50%}
+.tm-hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,27,51,.15) 0%,rgba(11,27,51,.78) 100%)}
+.tm-hero::after{content:"";position:absolute;right:-30px;bottom:-30px;width:150px;height:150px;border-radius:50%;background:#EA6A12;opacity:.9;z-index:1}
+.tm-hero-in{position:relative;z-index:2;padding:22px 20px;max-width:88%}
+.tm-hero h2{font-size:26px;line-height:1.1;font-weight:800;margin:6px 0 8px}
+.tm-hero p{font-size:13px;line-height:1.45;opacity:.92;font-weight:500}
+.tm-eyebrow{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:#EA6A12;color:#fff;padding:3px 9px;border-radius:99px}
+.tm-emner{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tm-emner button{font-size:12px;font-weight:700;color:#1D4ED8;background:#E4EEFF;padding:7px 12px;min-height:34px;border-radius:99px}.tm-emner button[aria-pressed="true"]{background:#1D4ED8;color:#fff}
+.tm-tl .m{display:block;font-size:11px;color:#9DB8F5;font-weight:600;margin-top:1px}.tm-folg .sub{color:#fff}
+.tm-leg{display:grid;grid-template-columns:1fr;gap:6px;background:#F5F8FF;border:1px solid #DCE7FB;border-radius:16px;padding:12px 14px;font-size:12px;color:#475569;line-height:1.4}
+.tm-b{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;margin-right:6px;white-space:nowrap}
+.tm-b.debat{background:#E4EEFF;color:#1D4ED8}.tm-b.nyhed{background:#FFE9D9;color:#B4470A}.tm-b.forslag{background:#fff;color:#0B1B33;border:1.5px solid #0B1B33}.tm-b.kritisk{background:#fff;color:#64748B;border:1.5px dashed #94A3B8}.tm-b.beslut{background:#DCFCE7;color:#166534}
+.tm-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tm-tog{display:inline-flex;background:#E4EEFF;border-radius:99px;padding:3px}
+.tm-tog button{font-size:12px;font-weight:700;color:#1D4ED8;padding:7px 13px;border-radius:99px;min-height:34px}
+.tm-tog button[aria-pressed="true"]{background:#1D4ED8;color:#fff}
+.tm-card{background:#fff;border:1px solid #E2E8F0;border-left:5px solid #1D4ED8;border-radius:18px;padding:14px 15px;box-shadow:0 6px 18px -12px rgba(11,27,51,.35)}
+.tm-card.nyhed{border-left-color:#EA6A12}
+.tm-card h4{color:#0B1B33;font-weight:800;font-size:15px;line-height:1.3;margin:7px 0 3px}
+.tm-meta{font-size:11px;color:#64748B;font-weight:600}
+.tm-card p{font-size:13px;color:#475569;line-height:1.5;margin-top:8px}
+.tm-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}
+.tm-act button,.tm-act a{font-size:12px;font-weight:700;border-radius:99px;padding:8px 14px;min-height:38px;display:inline-flex;align-items:center;gap:6px}
+.tm-act .p{background:#1D4ED8;color:#fff}.tm-act .s{background:#fff;color:#1D4ED8;border:1px solid #CBD9F6}
+.tm-folg{background:#0B1B33;border-radius:24px;padding:18px 16px;color:#fff}
+.tm-folg h3{font-size:18px;font-weight:800}.tm-folg .sub{font-size:12px;opacity:.8;margin-top:2px}
+.tm-tl{list-style:none;margin:14px 0 0;padding:0 0 0 18px;border-left:2px solid #2f63e0}
+.tm-tl li{position:relative;padding:0 0 14px 14px}.tm-tl li::before{content:"";position:absolute;left:-26px;top:3px;width:12px;height:12px;border-radius:50%;background:#EA6A12;border:2px solid #0B1B33}
+.tm-tl button{text-align:left;color:#fff;font-size:13px;font-weight:700;line-height:1.35}.tm-tl .d{font-size:11px;color:#9DB8F5;font-weight:700;display:block}
+.tm-rel{margin-top:6px;background:rgba(255,255,255,.08);border-radius:16px;padding:12px 13px}
+.tm-rel h4{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#FFB27A}
+.tm-rel button{display:block;text-align:left;color:#fff;font-size:13px;font-weight:700;margin-top:8px;line-height:1.35}
+.tm-rel button small{display:block;font-weight:600;color:#9DB8F5;font-size:11px}
+.tm-genvej{width:100%;display:flex;align-items:center;gap:14px;text-align:left;border-radius:22px;padding:14px 16px;color:#fff;background:linear-gradient(120deg,#0B1B33 0%,#1D4ED8 100%);box-shadow:0 14px 28px -16px rgba(29,78,216,.7);border-bottom:4px solid #EA6A12}
+.tm-genvej .ic{flex:0 0 46px;height:46px;border-radius:50%;background:#EA6A12;display:flex;align-items:center;justify-content:center}
+.tm-genvej b{display:block;font-size:16px;font-weight:800;line-height:1.2}.tm-genvej small{display:block;font-size:12px;opacity:.85;margin-top:2px;font-weight:500}
+</style>
 </head>
 <body class="text-slate-800 antialiased selection:bg-blue-100 min-h-screen flex flex-col">
 
@@ -621,6 +662,7 @@ body.on-sub #page-band{display:block}
                         <button role="menuitem" class="tm-i" onclick="topMere(()=>switchTab('video'))">Video</button>
                         <button role="menuitem" class="tm-i" onclick="topMere(()=>openSubpage('byraadet'))">Byrådet</button>
                         <button role="menuitem" class="tm-i" onclick="topMere(()=>openSubpage('djursland'))">Venstre Djursland</button>
+                        <button role="menuitem" class="tm-i" onclick="topMere(()=>openSubpage('tema-aarhus-airport'))">Aarhus Airport &amp; Kasernen</button>
                         <button role="menuitem" class="tm-i" onclick="topMere(()=>openSubpage('bestyrelse'))">Bestyrelsen</button>
                         <button role="menuitem" class="tm-i" onclick="topMere(()=>openSubpage('vu'))">Venstre Ungdom</button>
                         <button role="menuitem" class="tm-i" onclick="topMere(()=>openSubpage('medlem'))">Bliv medlem</button>
@@ -687,6 +729,13 @@ body.on-sub #page-band{display:block}
                     <button type="button" class="nc-arrow" id="nc-next" aria-label="Næste"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
                 </div>
             </div>
+
+            <!-- RC48.56: genvej til temasiden -->
+            <button type="button" id="tema-genvej" class="tm-genvej" onclick="openSubpage('tema-aarhus-airport')" aria-label="Åbn temasiden Aarhus Airport og Kasernen">
+                <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" fill="#fff"/></svg></span>
+                <span style="flex:1"><b>Aarhus Airport &amp; Kasernen</b><small>Følg sagen: artikler, debat og udmeldinger</small></span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
 
             <!-- NÆSTE / AKTUELT: stort, fremhaevet kort — naeste kalenderbegivenhed hvis der
                  findes én, ellers den nyeste "Lige nu"-historie. Ingen opdigtet indhold. -->
@@ -824,6 +873,13 @@ body.on-sub #page-band{display:block}
                     <div class="flex items-center gap-3">
                         <div class="flex-shrink-0" style="width:40px;height:40px;"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false" style="display:block;"><g clip-path="url(#mereClip)"><rect width="48" height="48" fill="url(#mereBlue)"/><path d="M0 42 C12 40 25 31 35 17" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="7" fill="none"/><path d="M48 19 C42 30 33 41 19 48 L48 48 Z" fill="url(#mereOrg)"/></g><path d="M24 11.5c-5.2 0-9 3.9-9 8.7 0 6.3 9 16.3 9 16.3s9-10 9-16.3c0-4.800-3.800-8.700-9-8.700z" fill="#fff"/><circle cx="24" cy="20.2" r="3.4" fill="#1D4ED8"/></svg></div>
                         <span class="font-semibold">Venstre Djursland</span>
+                    </div>
+                    <i data-lucide="chevron-right" class="w-5 h-5 text-slate-400 group-hover:text-v-blue transition-colors"></i>
+                </button>
+<button onclick="openSubpage('tema-aarhus-airport')" class="w-full px-5 py-4 flex items-center justify-between hover:bg-slate-50 text-left group">
+                    <div class="flex items-center gap-3">
+                        <div class="flex-shrink-0" style="width:40px;height:40px;"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false" style="display:block;"><g clip-path="url(#mereClip)"><rect width="48" height="48" fill="url(#mereBlue)"/><path d="M0 42 C12 40 25 31 35 17" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="7" fill="none"/><path d="M48 19 C42 30 33 41 19 48 L48 48 Z" fill="url(#mereOrg)"/></g><g transform="translate(12 12)"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" fill="#fff"/></g></svg></div>
+                        <span class="font-semibold">Aarhus Airport &amp; Kasernen</span>
                     </div>
                     <i data-lucide="chevron-right" class="w-5 h-5 text-slate-400 group-hover:text-v-blue transition-colors"></i>
                 </button>
@@ -1572,6 +1628,7 @@ body.on-sub #page-band{display:block}
               langText: 'DEBATINDLÆG – skribentens egen holdning.\n\nI et debatindlæg i Din Avis skriver Lars Gerner, Ebeltoft, at Syddjurs Kommune ifølge ham reagerer for passivt på de nye arbejdspladser, der senest i 2029 etableres i Tirstrup i forbindelse med Forsvarets udbygning. Han foreslår blandt andet en task force i kommunen, dialog med Forsvaret om en samlet løsning for bosætning og en »fast track« for sager og tilladelser.\n\nKilde: Din Avis, debatindlæg af Lars Gerner, 27. november 2026.', image: '',
               externalLink: 'https://dinavis.dk/debat/ECE19874808/4500-nye-arbejdspladser-vi-risikerer-at-tabe-gevinsten-paa-gulvet/', externalLinkLabel: 'Læs debatindlægget hos Din Avis',
               bjaelke: true, bjaelkeKilde: 'Din Avis · Debat', bjaelkeDato: '2026-11-27T12:15:00+01:00', bjaelkeUdloeb: '2026-12-11',
+              relateret: [{ id: 900026, label: 'Læs kommunens svar' }], tema: ['aarhus-airport'], temaType: 'debat', temaRelateret: true, temaEmner: ['Erhverv og arbejdspladser', 'Forsvaret på Djursland'], bestyrelseForfatter: ['Lars Gerner'],
               mediaPersons: [] },
             // RC48.54: DEBATINDLÆG i Din Avis af byrådsmedlemmerne fra Venstre og Danmarksdemokraterne, Syddjurs, 30.11.2026 kl. 10.00.
             // Skribenterne er en gruppe uden angivne enkeltnavne -> ingen enkeltprofil. Én registrering: forsidekarrusel (ikke noCarousel),
@@ -1595,6 +1652,66 @@ body.on-sub #page-band{display:block}
               gallery: [{ src: './virksomhedsbesoeg-uptimast-vaerksted.jpg', alt: 'Deltagerne på virksomhedsbesøg i værkstedet hos Uptimast' }],
               externalLink: 'https://uptimast.dk/', externalLinkLabel: 'Læs mere om Uptimast',
               bjaelke: true, bjaelkeKilde: 'Venstre Syddjurs', bjaelkeDato: '2026-12-03', bjaelkeUdloeb: '2026-12-17',
+              mediaPersons: [] },
+            // RC48.56: Temaet »Aarhus Airport & Kasernen«. Historiske artikler er profileOnly (ikke under Nyheder/forside/bjælke), men samles på temasiden via tema:['aarhus-airport'].
+            { id: 900020, title: 'Forsvaret kan blive en løftestang for erhverv og arbejdspladser', category: 'Debat', date: '2025-07-23', neverHero: true, profileOnly: true, medie: 'Din Avis',
+              forfatter: 'John Finmann', artikelType: 'Debatindlæg',
+              shortText: 'Debatindlæg i Din Avis: Skribenten mener, at Syddjurs bør gå efter nye militære faciliteter, og peger på området ved Aarhus Airport i Tirstrup.',
+              langText: 'DEBATINDLÆG – skribentens egen holdning.\n\nI et debatindlæg i Din Avis mener skribenten, at Syddjurs bør gå med i kampen om nye militære faciliteter, og han peger på området ved Aarhus Airport i Tirstrup blandt andet på grund af infrastruktur og store ubebyggede arealer. Ifølge skribenten kan forsvarsinvesteringer give flere job, et stærkere erhvervsliv og højere skatteindtægter.\n\nKilde: Din Avis, debatindlæg af John Finmann, 23. juli 2025.', image: '',
+              externalLink: 'https://dinavis.dk/debat/ECE18382616/forsvaret-kan-blive-en-loeftestang-for-erhverv-og-arbejdspladser/', externalLinkLabel: 'Læs debatindlægget hos Din Avis',
+              temaEmner: ['Ny kaserne ved Tirstrup', 'Erhverv og arbejdspladser', 'Aarhus Airport'], bestyrelseForfatter: ['John Finmann'], tema: ['aarhus-airport'], temaType: 'debat', mediaPersons: [] },
+            { id: 900021, title: 'Djursland er Danmarks nye militære superkorridor', category: 'Debat', date: '2026-01-20', neverHero: true, profileOnly: true, medie: 'Din Avis',
+              forfatter: 'John Finmann', artikelType: 'Debatindlæg',
+              shortText: 'Debatindlæg i Din Avis: Skribenten hævder, at Djursland har Danmarks stærkeste forsvarskorridor, og henviser til aktindsigter om erhvervsjord ved Aarhus Airport.',
+              langText: 'DEBATINDLÆG – skribentens egen holdning.\n\nI et debatindlæg i Din Avis skriver skribenten, at Djursland ifølge ham har Danmarks stærkeste forsvarskorridor. Han henviser til aktindsigter, ifølge hvilke investoren Fairchild Denmark planlægger at udvikle op mod tre millioner kvadratmeter erhvervsjord ved Aarhus Airport, og vurderer, at udviklingen kan styrke erhvervslivet og skattegrundlaget i Syddjurs. Indlægget argumenterer ensidigt for udviklingen.\n\nKilde: Din Avis, debatindlæg af John Finmann, 20. januar 2026.', image: '',
+              externalLink: 'https://dinavis.dk/debat/ECE18938161/djursland-er-danmarks-nye-militaere-superkorridor/', externalLinkLabel: 'Læs debatindlægget hos Din Avis',
+              temaEmner: ['Militær superkorridor', 'Erhverv og arbejdspladser', 'Aarhus Airport'], bestyrelseForfatter: ['John Finmann'], tema: ['aarhus-airport'], temaType: 'debat', mediaPersons: [] },
+            { id: 900022, title: 'Militær superkorridor på Djursland: En trussel mod lokalsamfundet?', category: 'Debat', date: '2026-03-05', neverHero: true, profileOnly: true, medie: 'Din Avis',
+              forfatter: 'Sofiya Skachko', artikelType: 'Debatindlæg',
+              shortText: 'Kritisk debatindlæg i Din Avis: Skribenten kritiserer planerne om en militær korridor på Djursland og efterlyser mere åbenhed om investeringerne ved Aarhus Airport.',
+              langText: 'DEBATINDLÆG – skribentens egen holdning.\n\nI et kritisk debatindlæg i Din Avis skriver Sofiya Skachko, at hun er bekymret for planerne om en militær korridor på Djursland, herunder en mulig stationering af F-35-kampfly i Tirstrup. Hun efterlyser mere gennemsigtighed om forsvarsministeriets køb af en del af Aarhus Lufthavn og om en planlagt investering fra Fairchild Denmark, peger på velfærd som alternativ til forsvarsinvesteringer og nævner miljørisici som PFAS.\n\nKilde: Din Avis, debatindlæg af Sofiya Skachko, 5. marts 2026.', image: '',
+              externalLink: 'https://dinavis.dk/debat/ECE19082848/militaer-superkorridor-paa-djursland-en-trussel-mod-lokalsamfundet/', externalLinkLabel: 'Læs debatindlægget hos Din Avis',
+              temaEmner: ['Militær superkorridor', 'Infrastruktur og lokalsamfund', 'Aarhus Airport'], tema: ['aarhus-airport'], temaType: 'debat', temaKritisk: true, mediaPersons: [] },
+            { id: 900023, title: 'Borgmestre reagerer på forslag om ny kaserne ved Aarhus Airport', category: 'Politik', date: '2026-03-16', neverHero: true, profileOnly: true, medie: 'Din Avis',
+              forfatter: 'Simon Carlson', artikelType: 'Nyhedsartikel',
+              shortText: 'Nyhedsartikel i Din Avis om et forslag fra Venstre om en ny kaserne ved Aarhus Airport i Tirstrup og reaktioner fra borgmestrene i Syddjurs og Norddjurs.',
+              langText: 'NYHEDSARTIKEL – omhandler et forslag, ikke en vedtaget beslutning.\n\nDin Avis skriver om et forslag fra Venstre om at placere en ny kaserne ved Aarhus Airport i Tirstrup. Syddjurs\' borgmester Michael Stegger (S) kalder ideen interessant og mener, den kan styrke lufthavnens sikkerhed og skabe arbejdspladser, men vil have en åben proces med inddragelse af kommunen og borgerne og sikre lufthavnens kommercielle drift. Norddjurs\' borgmester Kasper Bjerregaard (V) er mere entydigt positiv.\n\nKilde: Din Avis, nyhedsartikel af Simon Carlson, 16. marts 2026.', image: '',
+              externalLink: 'https://dinavis.dk/samfund/ECE19116622/borgmestre-reagerer-paa-forslag-om-ny-kaserne-ved-aarhus-airport/', externalLinkLabel: 'Læs artiklen hos Din Avis',
+              temaEmner: ['Ny kaserne ved Tirstrup', 'Aarhus Airport'], tema: ['aarhus-airport'], temaType: 'nyhed', temaStatus: 'forslag', mediaPersons: [] },
+            { id: 900024, title: 'Syddjurs risikerer at stå på sidelinjen i kampen om en ny kaserne', category: 'Debat', date: '2026-04-08', neverHero: true, profileOnly: true, medie: 'Din Avis',
+              forfatter: 'John Finmann', artikelType: 'Debatindlæg',
+              shortText: 'Debatindlæg i Din Avis: Skribenten mener, at Syddjurs mangler handlekraft i debatten om en kaserne på Djursland, og peger på Aarhus Airport som en stærk placering.',
+              langText: 'DEBATINDLÆG – skribentens egen holdning.\n\nI et debatindlæg i Din Avis mener skribenten, at Syddjurs risikerer at stå uden for processen om en ny kaserne, fordi kommunen vil have flere oplysninger, før den tager stilling. Han peger på Randers, som har meldt klart ud, og på området ved Aarhus Airport i Tirstrup som en stærk mulighed, og forventer direkte og afledte arbejdspladser og nye opgaver til lokale virksomheder.\n\nKilde: Din Avis, debatindlæg af John Finmann, 8. april 2026.', image: '',
+              externalLink: 'https://dinavis.dk/debat/ECE19180030/syddjurs-risikerer-at-staa-paa-sidelinjen-i-kampen-om-en-ny-kaserne/', externalLinkLabel: 'Læs debatindlægget hos Din Avis',
+              temaEmner: ['Ny kaserne ved Tirstrup', 'Erhverv og arbejdspladser'], bestyrelseForfatter: ['John Finmann'], tema: ['aarhus-airport'], temaType: 'debat', mediaPersons: [] },
+            { id: 900025, title: 'Det betaler sig at kæmpe for arbejdspladser til Syddjurs', category: 'Debat', date: '2026-07-14', neverHero: true, profileOnly: true, medie: 'Din Avis',
+              forfatter: 'John Finmann', artikelType: 'Debatindlæg',
+              shortText: 'Debatindlæg i Din Avis: Skribenten glæder sig over placeringen af nyt luftforsvar ved Flyvestation Tirstrup og opfordrer til, at Syddjurs også arbejder for en kaserne.',
+              langText: 'DEBATINDLÆG – skribentens egen holdning.\n\nI et debatindlæg i Din Avis skriver skribenten, at forligskredsen har besluttet at placere en af Danmarks permanente fredstidslokationer for nyt jordbaseret luftforsvar ved Flyvestation Tirstrup. Han opfordrer til, at Syddjurs også arbejder for en permanent kaserne og til tværpolitisk samarbejde om flere forsvarsarbejdspladser.\n\nKilde: Din Avis, debatindlæg af John Finmann, 14. juli 2026.', image: '',
+              externalLink: 'https://dinavis.dk/debat/ECE19473770/det-betaler-sig-at-kaempe-for-arbejdspladser-til-syddjurs/', externalLinkLabel: 'Læs debatindlægget hos Din Avis',
+              temaEmner: ['Forsvaret på Djursland', 'Ny kaserne ved Tirstrup', 'Erhverv og arbejdspladser'], bestyrelseForfatter: ['John Finmann'], tema: ['aarhus-airport'], temaType: 'debat', mediaPersons: [] },
+            { id: 900027, title: 'Venstre vil placere ny kaserne ved lufthavnen', category: 'Politik', date: '2026-03-16', neverHero: true, profileOnly: true, medie: 'Din Avis',
+              forfatter: 'Danni Paulsen', artikelType: 'Nyhedsartikel',
+              shortText: 'Nyhedsartikel i Din Avis om Venstres forslag om en ny kaserne ved lufthavnen i Tirstrup som en del af en fordobling af antallet af værnepligtige.',
+              langText: 'NYHEDSARTIKEL – omhandler et politisk forslag, ikke en vedtaget beslutning.\n\nDin Avis skriver, at Venstre vil fordoble antallet af værnepligtige i Danmark, hvilket ifølge forslaget kræver mindst tre nye kaserner: den første på Fyn, den næste i Østjylland og en tredje i Tirstrup ved lufthavnen i forbindelse med opbygningen af det jordbaserede luftforsvar. Forslaget blev fremsat af Venstres statsministerkandidat Troels Lund Poulsen, og ifølge artiklen erklærede statsminister Mette Frederiksen sig enig i oplægget. Gert Bjerregaard (V), medlem af Aarhus Byråd, kalder nyheden positiv for Djursland og Østjylland.\n\nKilde: Din Avis, nyhedsartikel af Danni Paulsen, 16. marts 2026.', image: '',
+              externalLink: 'https://dinavis.dk/politik/ECE19114669/venstre-vil-placere-ny-kaserne-ved-lufthavnen/', externalLinkLabel: 'Læs artiklen hos Din Avis',
+              tema: ['aarhus-airport'], temaType: 'nyhed', temaStatus: 'forslag', temaEmner: ['Ny kaserne ved Tirstrup', 'Aarhus Airport', 'Forsvaret på Djursland'], mediaPersons: [] },
+            { id: 900028, title: 'Forsvar mørklægger aftale med Aarhus Airport af hensyn til rigets sikkerhed', category: 'Samfund', date: '2026-01-20', neverHero: true, profileOnly: true, medie: 'Din Avis',
+              forfatter: 'Danni Paulsen', artikelType: 'Nyhedsartikel',
+              shortText: 'Nyhedsartikel i Din Avis om Forsvarets køb af infrastruktur fra Aarhus Airport og Forsvarskommandoens afslag på aktindsigt af hensyn til rigets sikkerhed.',
+              langText: 'NYHEDSARTIKEL – omhandler en indgået aftale.\n\nDin Avis skriver, at Forsvaret har købt infrastruktur fra Aarhus Airport for omkring 70 mio. kr., og at Forsvaret ifølge aftalen overtager ansvaret for et vedligeholdelsesefterslæb på tekniske anlæg, blandt andet hovedbanen og banelyset. Efterslæbets størrelse er ikke oplyst: Avisen fik aktindsigt i en tilstandsvurdering, men oplysninger om tilstand, forventede udgifter og tidspunkter er overstreget. Forsvarskommandoen begrunder det med rigets sikkerhed og forsvar.\n\nKilde: Din Avis, nyhedsartikel af Danni Paulsen, 20. januar 2026.', image: '',
+              externalLink: 'https://dinavis.dk/samfund/ECE18935072/forsvar-moerklaegger-aftale-med-aarhus-airport-af-hensyn-til-rigets-sikkerhed/', externalLinkLabel: 'Læs artiklen hos Din Avis',
+              tema: ['aarhus-airport'], temaType: 'nyhed', temaStatus: 'beslutning', temaEmner: ['Aarhus Airport', 'Forsvaret på Djursland', 'Infrastruktur og lokalsamfund'], mediaPersons: [] },
+            // RC48.56: Din Avis NYHEDSARTIKEL (ikke debatindlæg) af LNT 9.12.2026 kl. 17.30 - kommunens svar paa Lars Gerners kritik. Selvstaendig, men relateret til 900017.
+            // Én registrering: karrusel, Nyheder (Seneste/Politik), Venstre Djursland, bjælke (egen bjaelkeTekst) og temasiden. Lars Gerner er IKKE forfatter.
+            { id: 900026, title: 'Taskforce, styregruppe og konferencer: Kommune slår tilbage mod kritik for passivitet', category: 'Politik', date: '2026-12-09', neverHero: true, medie: 'Din Avis',
+              sektioner: ['djursland'], djurslandGruppe: 'artikel',
+              forfatter: 'LNT', artikelType: 'Nyhedsartikel', emne: 'Erhverv, vækst og arbejdspladser',
+              shortText: 'Nyhedsartikel i Din Avis: Syddjurs Kommune afviser kritik fra Lars Gerner for at være for passiv over for Forsvarets udbygning og de nye arbejdspladser ved Tirstrup.',
+              langText: 'NYHEDSARTIKEL – opfølgning på Lars Gerners debatindlæg. Artiklen er ikke skrevet af Lars Gerner.\n\nDin Avis skriver, at Syddjurs Kommune afviser kritikken fra Lars Gerner, der i et debatindlæg har kritiseret kommunen for at være for passiv i forhold til Forsvarets udbygning ved Aarhus Lufthavn og de nye arbejdspladser ved Tirstrup.\n\nI et skriftligt svar til Din Avis siger kommunens pressechef, Ole Bjarke Nielsen, at kommunen siden foråret 2026 har arbejdet med Forsvaret og InterForce om erhvervsudvikling, blandt andet med en konference på lufthavnen i september 2026 for virksomheder, der vil levere til Forsvaret. Ifølge ham blev en taskforce nedsat i august 2026 sammen med en styregruppe og en arbejdsgruppe, og en opfølgende begivenhed er planlagt til første kvartal af 2027.\n\nKilde: Din Avis, nyhedsartikel af LNT, 9. december 2026.', image: '',
+              externalLink: 'https://dinavis.dk/samfund/ECE19911850/taskforce-styregruppe-og-konferencer-kommune-slaar-tilbage-mod-kritik-for-passivitet/', externalLinkLabel: 'Læs artiklen hos Din Avis',
+              bjaelke: true, bjaelkeKilde: 'Din Avis', bjaelkeTekst: 'Kommunen svarer på Lars Gerners kritik om erhvervsudvikling.', bjaelkeDato: '2026-12-09T17:30:00+01:00', bjaelkeUdloeb: '2026-12-23',
+              relateret: [{ id: 900017, label: 'Læs Lars Gerners oprindelige debatindlæg' }], tema: ['aarhus-airport'], temaType: 'nyhed', temaRelateret: true, temaEmner: ['Erhverv og arbejdspladser', 'Forsvaret på Djursland'], bestyrelseOmtalt: ['Lars Gerner'], opfoelgning: true,
               mediaPersons: [] }
         ];
         // RC48.25: Facebook-video på Christoffer Pedersens profil (titel/indhold endnu ikke verificeret). Ikke en nyhed -> ikke i Nyheder/karrusel.
@@ -1977,6 +2094,132 @@ body.on-sub #page-band{display:block}
         function baOpen(i) { BA.idx = i; const box = baEnsureBox(); box.hidden = false; BA.open = true; document.body.style.overflow = 'hidden'; baShow(); box.querySelector('.ba-x').focus(); }
         function baStep(d) { const a = baFind(BA.album); if (!a) return; BA.idx = (BA.idx + d + a.billeder.length) % a.billeder.length; baShow(); }
         function baClose() { const box = document.getElementById('ba-lb'); if (box) box.hidden = true; BA.open = false; document.body.style.overflow = ''; }
+
+        // ==================================================
+        // RC48.56: TEMASIDE »Aarhus Airport & Kasernen«. Artikler hentes fra det fælles register (newsItemsAll) via tema:['aarhus-airport'].
+        // Historiske artikler vises KUN her (profileOnly) og er aldrig "nye" i nyhedsbjælken. Nye artikler sættes af nyhedsagenten (kun sikre match).
+        // soegeord bruges af nyhedsagenten – ikke af appen (usikre match skal godkendes manuelt).
+        const TEMA_CONFIG = {
+            'aarhus-airport': {
+                titel: 'Aarhus Airport & Kasernen',
+                billede: './aarhus-airport.jpg', billedeAlt: 'Aarhus Airport', billedeKilde: '',
+                emner: ['Aarhus Airport', 'Ny kaserne ved Tirstrup', 'Forsvaret på Djursland', 'Militær superkorridor', 'Erhverv og arbejdspladser', 'Infrastruktur og lokalsamfund'],
+                soegeord: ['Aarhus Airport', 'Aarhus Lufthavn', 'Tirstrup', 'Ny kaserne', 'Forsvaret på Djursland', 'Militær superkorridor', 'Militær infrastruktur', 'Forsvarsrelaterede arbejdspladser']
+            }
+        };
+        let TEMA_SORT = 'nyeste';
+        let TEMA_EMNE = '';
+        function temaItems(key) {
+            const eod = new Date(); eod.setHours(23, 59, 59, 999);
+            return newsItemsAll().filter(n => Array.isArray(n.tema) && n.tema.includes(key) && new Date(n.date) <= eod);
+        }
+        function temaBadges(n) {
+            let h = n.temaType === 'nyhed' ? '<span class="tm-b nyhed">Nyhed</span>' : '<span class="tm-b debat">Debatindlæg</span>';
+            if (n.temaStatus === 'forslag') h += '<span class="tm-b forslag">Politisk forslag</span>';
+            if (n.temaStatus === 'beslutning') h += '<span class="tm-b beslut">Aftale / beslutning</span>';
+            if (n.temaKritisk) h += '<span class="tm-b kritisk">Kritisk</span>';
+            if (n.temaRelateret) h += '<span class="tm-b kritisk">Relateret</span>';
+            return h;
+        }
+        function temaCard(n) {
+            const meta = [n.artikelType && n.forfatter ? moedeEsc(n.artikelType) + ' af ' + moedeEsc(n.forfatter) : '', n.medie ? moedeEsc(n.medie) : '', n.dateUnverified ? '' : moedeEsc(daDateLong(n.date))].filter(Boolean).join(' · ');
+            const ext = /^https?:\/\//i.test(String(n.externalLink || '')) ? `<a class="s" href="${moedeEsc(n.externalLink)}" target="_blank" rel="noopener">${moedeEsc(n.externalLinkLabel || 'Læs mere')} <i data-lucide="external-link" class="w-3.5 h-3.5"></i></a>` : '';
+            return `<article class="tm-card ${n.temaType === 'nyhed' ? 'nyhed' : ''}">
+                <div>${temaBadges(n)}</div>
+                <h4>${moedeEsc(n.title)}</h4>
+                <div class="tm-meta">${meta}</div>
+                <p>${moedeEsc(n.shortText || '')}</p>
+                <div class="tm-act"><button type="button" class="p" onclick="openNewsDetail(${n.id})">Læs resumé</button>${ext}</div>
+            </article>`;
+        }
+        function temaFiltered(key) { return temaItems(key).filter(n => !TEMA_EMNE || (Array.isArray(n.temaEmner) && n.temaEmner.includes(TEMA_EMNE))); }
+        function temaTidslinje(key) {
+            const asc = temaFiltered(key).sort((a, b) => new Date(a.date) - new Date(b.date));
+            if (!asc.length) return '<p class="sub">Ingen artikler under dette emne.</p>';
+            return `<ol class="tm-tl">${asc.map(n => `<li><span class="d">${moedeEsc(daDateLong(n.date))} · ${n.temaType === 'nyhed' ? 'Nyhed' : 'Debatindlæg'}${n.temaStatus === 'forslag' ? ' · Politisk forslag' : ''}${n.temaStatus === 'beslutning' ? ' · Aftale/beslutning' : ''}</span><button type="button" onclick="openNewsDetail(${n.id})">${moedeEsc(n.title)}</button><span class="m">${[n.forfatter ? moedeEsc(n.forfatter) : '', n.medie ? moedeEsc(n.medie) : ''].filter(Boolean).join(' · ')}</span></li>`).join('')}</ol>`;
+        }
+        function temaListe(key) {
+            const it = temaFiltered(key).sort((a, b) => TEMA_SORT === 'nyeste' ? new Date(b.date) - new Date(a.date) : new Date(a.date) - new Date(b.date));
+            return `<div class="space-y-3">${it.map(temaCard).join('')}</div>`;
+        }
+        function temaSort(v) {
+            TEMA_SORT = v;
+            temaOpdater();
+            document.querySelectorAll('#tema-tog button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v)));
+            if (window.lucide) lucide.createIcons();
+        }
+        function temaOpdater() {
+            const l = document.getElementById('tema-liste'); if (l) l.innerHTML = temaListe('aarhus-airport');
+            const t = document.getElementById('tema-tl'); if (t) t.innerHTML = temaTidslinje('aarhus-airport');
+            const c = document.getElementById('tema-antal'); if (c) c.textContent = temaFiltered('aarhus-airport').length + ' artikler';
+            document.querySelectorAll('#tema-emner button').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.e || '') === TEMA_EMNE)));
+            if (window.lucide) lucide.createIcons();
+        }
+        function temaEmne(e) { TEMA_EMNE = e || ''; temaOpdater(); }
+        function temaHtml(key) {
+            const C = TEMA_CONFIG[key]; const all = temaItems(key);
+            const asc = [...all].sort((a, b) => new Date(a.date) - new Date(b.date));
+            const rel = asc.filter(n => n.temaRelateret);
+            return `
+                <div class="tm-hero">
+                    ${C.billede ? `<img src="${moedeEsc(C.billede)}" alt="${moedeEsc(C.billedeAlt)}" onerror="this.remove()">` : ''}
+                    <div class="tm-hero-in">
+                        <span class="tm-eyebrow">Tema</span>
+                        <h2>${moedeEsc(C.titel)}</h2>
+                        <p>Artikler, debatindlæg og politiske udmeldinger om lufthavnen, en mulig kaserne ved Tirstrup og Forsvarets udvikling på Djursland.</p>
+                    </div>
+                </div>
+                <div class="tm-emner" id="tema-emner" role="group" aria-label="Filtrér efter emne">
+                    <button type="button" data-e="" aria-pressed="${!TEMA_EMNE}" onclick="temaEmne('')">Alle</button>${C.emner.map(e => `<button type="button" data-e="${moedeEsc(e)}" aria-pressed="${TEMA_EMNE === e}" onclick="temaEmne(this.dataset.e)">${moedeEsc(e)}</button>`).join('')}</div>
+                <div class="tm-leg">
+                    <div><span class="tm-b debat">Debatindlæg</span>Skribentens egen holdning.</div>
+                    <div><span class="tm-b nyhed">Nyhed</span>Redaktionel artikel, ikke en holdning.</div>
+                    <div><span class="tm-b forslag">Politisk forslag</span>Handler om et politisk forslag, ikke en vedtaget beslutning.</div>
+                    <div><span class="tm-b beslut">Aftale / beslutning</span>Beskriver en indgået aftale eller officiel beslutning, som avisen omtaler.</div>
+                </div>
+                <div class="tm-bar"><h3 id="tema-antal" class="text-xs font-bold uppercase tracking-widest text-slate-600">${temaFiltered(key).length} artikler</h3>
+                    <div class="tm-tog" id="tema-tog" role="group" aria-label="Sortering">
+                        <button type="button" data-v="nyeste" aria-pressed="${TEMA_SORT === 'nyeste'}" onclick="temaSort('nyeste')">Nyeste først</button>
+                        <button type="button" data-v="aeldste" aria-pressed="${TEMA_SORT === 'aeldste'}" onclick="temaSort('aeldste')">Ældste først</button>
+                    </div></div>
+                <div id="tema-liste">${temaListe(key)}</div>
+                <section class="tm-folg" aria-labelledby="tm-folg-h">
+                    <h3 id="tm-folg-h">Følg sagen</h3>
+                    <div class="sub">Sagens udvikling i kronologisk rækkefølge.</div>
+                    <div id="tema-tl">${temaTidslinje(key)}</div>
+                    ${rel.length ? `<div class="tm-rel"><h4>Relaterede artikler</h4>${rel.map(n => `<button type="button" onclick="openNewsDetail(${n.id})"><small>${n.temaType === 'nyhed' ? 'Nyhedsartikel · kommunens svar' : 'Debatindlæg · Lars Gerner'}</small>${moedeEsc(n.title)}</button>`).join('')}</div>` : ''}
+                </section>`;
+        }
+
+        // RC48.56: Bestyrelsesprofil – KUN for medlemmer med bekræftede artikler (feltet bestyrelseForfatter = skrevet af, bestyrelseOmtalt = omtalt).
+        // Matcher på navn. Artiklerne er de samme som under Nyheder/temasiden – de kopieres ikke.
+        function bestyrelseArtikler(name) {
+            const eod = new Date(); eod.setHours(23, 59, 59, 999);
+            const all = newsItemsAll().filter(n => new Date(n.date) <= eod).sort((a, b) => new Date(b.date) - new Date(a.date));
+            return {
+                skrevet: all.filter(n => Array.isArray(n.bestyrelseForfatter) && n.bestyrelseForfatter.includes(name)),
+                omtalt: all.filter(n => Array.isArray(n.bestyrelseOmtalt) && n.bestyrelseOmtalt.includes(name))
+            };
+        }
+        function openBestyrelseProfil(i) {
+            const p = (state.bestyrelse || [])[i]; if (!p) return;
+            const a = bestyrelseArtikler(p.name);
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById('admin-module-container').classList.add('hidden');
+            const sp = document.getElementById('subpage-container'), c = document.getElementById('subpage-content');
+            sp.classList.remove('hidden'); window.scrollTo({ top: 0, behavior: 'smooth' });
+            const kort = n => `<div class="cursor-pointer group pb-3 border-b border-slate-100 last:border-0 last:pb-0" role="button" tabindex="0" onclick="openNewsDetail(${n.id})" onkeydown="if(event.key==='Enter'){openNewsDetail(${n.id});}">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-orange-500 block">${moedeEsc(n.opfoelgning ? 'Opfølgning · ' : '')}${moedeEsc(n.artikelType || n.category || 'Artikel')}</span>
+                    <h4 class="text-[#0B1B33] font-bold text-sm leading-snug mt-0.5 group-hover:text-v-blue transition-colors">${moedeEsc(n.title)}</h4>
+                    <p class="text-slate-400 text-[11px] mt-1">${[n.medie ? moedeEsc(n.medie) : '', moedeEsc(daDateLong(n.date))].filter(Boolean).join(' · ')}</p></div>`;
+            c.innerHTML = `<h2 class="text-xl font-bold flex items-center gap-2 text-v-blue"><i data-lucide="user"></i> ${moedeEsc(p.name)}</h2>
+                <p class="text-xs text-slate-500 -mt-2">${moedeEsc(p.rolle || 'Bestyrelsen')} · Venstre i Syddjurs</p>
+                ${p.presentation ? `<p class="text-sm text-slate-600">${moedeEsc(p.presentation)}</p>` : ''}
+                ${a.skrevet.length ? `<div class="border-t border-slate-100 pt-4"><h3 class="text-xs font-bold uppercase tracking-widest text-slate-600 mb-3">Skrevet af ${moedeEsc(p.name)}</h3><div class="space-y-3">${a.skrevet.map(kort).join('')}</div></div>` : ''}
+                ${a.omtalt.length ? `<div class="border-t border-slate-100 pt-4"><h3 class="text-xs font-bold uppercase tracking-widest text-slate-600 mb-3">Omtalt og opfølgning</h3><div class="space-y-3">${a.omtalt.map(kort).join('')}</div></div>` : ''}`;
+            if (window.lucide) lucide.createIcons();
+        }
+
         function openSubpage(type) {
             document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
             document.getElementById('admin-module-container').classList.add('hidden');            const subpage = document.getElementById('subpage-container');
@@ -2028,8 +2271,13 @@ body.on-sub #page-band{display:block}
             } else if (type === 'bestyrelse') {
                 // Bevidst UDEN billeder — ren tekstliste (navn + rolle), som anmodet.
                 html = `<h2 class="text-xl font-bold flex items-center gap-2 text-v-blue"><i data-lucide="users"></i> Bestyrelsen</h2><div class="bg-white rounded-2xl border border-slate-200 divide-y divide-slate-100 overflow-hidden">`;
-                (state.bestyrelse || []).forEach(p => {
-                    html += `
+                (state.bestyrelse || []).forEach((p, bi) => {
+                    const ba = bestyrelseArtikler(p.name), harArt = ba.skrevet.length + ba.omtalt.length > 0;
+                    html += harArt ? `
+                        <button type="button" onclick="openBestyrelseProfil(${bi})" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-slate-50" style="min-height:44px;">
+                            <span class="font-semibold text-sm text-v-blue">${p.name} <span class="text-[10px] font-bold text-orange-500">· ${ba.skrevet.length + ba.omtalt.length} ${ba.skrevet.length + ba.omtalt.length === 1 ? 'artikel' : 'artikler'}</span></span>
+                            <span class="text-xs text-slate-500 flex items-center gap-1">${p.rolle || ''} <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i></span>
+                        </button>` : `
                         <div class="px-4 py-3 flex items-center justify-between">
                             <span class="font-semibold text-sm text-slate-800">${p.name}</span>
                             <span class="text-xs text-slate-500">${p.rolle || ''}</span>
@@ -2097,6 +2345,9 @@ body.on-sub #page-band{display:block}
                             </div>`).join('')}
                     </div></div>`;
                 });
+            } else if (type === 'tema-aarhus-airport') {
+                TEMA_EMNE = '';
+                html = `<div class="space-y-4">${temaHtml('aarhus-airport')}</div>`;
             } else if (type === 'kontakt') {
                 const K = state.kontakt || {};
                 const okUrl = u => /^https:\/\//i.test(String(u || '')) ? u : '';
@@ -2557,6 +2808,7 @@ body.on-sub #page-band{display:block}
                     <button onclick="openPdfModal('${item.pdf}', '${item.title.replace(/'/g, "\\'")}')" class="inline-flex items-center gap-2 bg-v-blue text-white font-bold text-xs px-4 py-2.5 rounded-full hover:bg-blue-700 transition-colors">
                         <i data-lucide="file-text" class="w-4 h-4"></i> ${item.pdfLabel || 'Læs hele dokumentet'}
                     </button>` : ''}
+                    ${(item.relateret || []).filter(r => newsItemsAll().some(n => n.id == r.id)).map(r => `<button type="button" onclick="openNewsDetail(${r.id})" class="inline-flex items-center gap-2 text-white font-bold text-xs px-4 py-2.5 rounded-full" style="background:#EA6A12;min-height:40px;">${moedeEsc(r.label)} <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></button>`).join('')}
                     ${item.externalLink ? `
                     <a href="${item.externalLink}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white border border-slate-200 text-v-blue font-bold text-xs px-4 py-2.5 rounded-full hover:bg-slate-50 transition-colors">
                         ${item.externalLinkLabel || 'Læs mere'} <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
@@ -4727,7 +4979,7 @@ var fu=document.querySelector('#tab-forside > .rounded-3xl.overflow-hidden.md\\:
   function manualItems(fileJson) {
     var out = [], now = Date.now();
     try { (typeof newsItemsAll === 'function' ? newsItemsAll() : []).forEach(function (n) {
-      if (n && n.bjaelke === true && n.externalLink) out.push({ kilde: n.bjaelkeKilde || n.medie || '', titel: n.title, link: n.externalLink, dato: n.bjaelkeDato || n.date, udloeb: n.bjaelkeUdloeb });
+      if (n && n.bjaelke === true && n.externalLink) out.push({ kilde: n.bjaelkeKilde || n.medie || '', titel: n.bjaelkeTekst || n.title, link: n.externalLink, dato: n.bjaelkeDato || n.date, udloeb: n.bjaelkeUdloeb });
     }); } catch (e) {}
     if (fileJson && Array.isArray(fileJson.artikler)) fileJson.artikler.forEach(function (a) { if (a) out.push({ kilde: a.kilde, titel: a.titel, link: a.link, dato: a.dato, udloeb: a.udloeb }); });
     return out.filter(function (it) {
